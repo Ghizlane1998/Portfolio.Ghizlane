@@ -1,6 +1,6 @@
-title: " Ghizlane LAMZOURI"
-logo: img/img.jpeg
-description: "Portfolio ingénieur IA, Data Scientist et Data Engineer"
+title: "Ghizlane LAMZOURI"
+logo: "/img/img.jpeg"
+description: "Ingénieure en Intelligence Artificielle | Data Scientist | Data Engineer"
 show_downloads: true
 theme: jekyll-theme-minimal
 lang: fr
